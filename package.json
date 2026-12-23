@@ -41,7 +41,7 @@
 	"devDependencies": {
 		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
 		"@eslint/js": "10.0.1",
-		"@eslint/markdown": "9.0.0",
+		"@eslint/markdown": "9.1.0",
 		"@types/js-yaml": "4.0.9",
 		"@types/mustache": "4.2.5",
 		"@types/node": "26.6.2",
