@@ -54,7 +54,8 @@
         "infra",
         "projectManagement",
         "tool",
-        "bug"
+        "bug",
+        "test"
       ]
     },
     {
